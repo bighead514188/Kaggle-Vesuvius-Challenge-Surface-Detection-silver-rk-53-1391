@@ -1,0 +1,9 @@
+提交代码
+fork-of-fork-of-fork-of-surface-nnunet-training.ipynb
+依赖文件
+nsubmit31.py
+模型配置文件
+三个json
+
+训练代码
+https://www.kaggle.com/code/jirkaborovec/surface-nnunet-training-inference-with-2xt4

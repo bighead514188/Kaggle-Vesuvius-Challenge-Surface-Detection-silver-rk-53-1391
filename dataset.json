@@ -1,0 +1,13 @@
+{
+    "channel_names": {
+        "0": "CT"
+    },
+    "labels": {
+        "background": 0,
+        "surface": 1,
+        "ignore": 2
+    },
+    "numTraining": 786,
+    "file_ending": ".tif",
+    "overwrite_image_reader_writer": "SimpleTiffIO"
+}
